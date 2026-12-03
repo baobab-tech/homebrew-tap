@@ -1,28 +1,28 @@
 class Pmcpg < Formula
   desc "Private MCP Gateway: local-first gateway between AI clients and MCP servers"
   homepage "https://github.com/baobab-tech/pMCPg"
-  version "0.1.8"
+  version "0.1.9"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.8/pmcpg-0.1.8-darwin-arm64.tar.gz"
-      sha256 "b2cbff890e1bcac8de3bb3614524343ca1f6ca3fd68faae663b53992ccc2473d"
+      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.9/pmcpg-0.1.9-darwin-arm64.tar.gz"
+      sha256 "be200853b50c44f5d977a8f5c5915d282f81eb8daa877df549d9b7197038da19"
     end
     on_intel do
-      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.8/pmcpg-0.1.8-darwin-x64.tar.gz"
-      sha256 "9b00e83edd680374c2027aeb097d788585c0f86fa27d3db20f62fff9d6a1ddb4"
+      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.9/pmcpg-0.1.9-darwin-x64.tar.gz"
+      sha256 "aed53864db80916dda9389ca6e2628e6c7b320268fa168b5d25da4216457359c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.8/pmcpg-0.1.8-linux-arm64.tar.gz"
-      sha256 "04affdfe6bc44a2dd67114a9c7b7c06f91e8a32d2e23273a48f92555493cc71e"
+      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.9/pmcpg-0.1.9-linux-arm64.tar.gz"
+      sha256 "c605235cbadd806bb1475552bbf9fc361c03d3cbd68486a2ea5a7ba6b3f7850f"
     end
     on_intel do
-      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.8/pmcpg-0.1.8-linux-x64.tar.gz"
-      sha256 "cb4b985197f32b187cc7b634c83ceaec69c83dabc008e45ca77dcd518ce821c9"
+      url "https://github.com/baobab-tech/pMCPg/releases/download/v0.1.9/pmcpg-0.1.9-linux-x64.tar.gz"
+      sha256 "99972f7aa359f55971aa9d8985de3bd3edab51c1753a72230a4d0643fa37a3a6"
     end
   end
 
